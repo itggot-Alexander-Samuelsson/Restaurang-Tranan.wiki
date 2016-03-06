@@ -1,4 +1,4 @@
-## # ## Kund
+## Kund
 Restaurang som bara säljer trankött. De vill visa att de har speciella trankötträtter. De vill att kunderna ska fatta att det är det bästa tranköttett. De vill ha en sida dekorerad av tranor, tran-tema. Lunchrestaurang för transkådare. Ligger vid hornborgasjön.
 
 “Såg en trana, åt en trana”
