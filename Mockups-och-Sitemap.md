@@ -38,3 +38,12 @@ Mobilsidan kommer att vara mycket lik originalet Det största skillnaden kommer 
 ## Sitemap
 
 https://github.com/itggot-Alexander-Samuelsson/Restaurang-Tranan/blob/master/Mockups%20%26%20Sitemap/sitemap%20tranan.png
+
+## Generellt
+
+Färgtema för samtliga mockups: Vi kommer ha många bilder på tranor och sjöar som bakgrund, därför kommer rutor och knappar vara lite transparenta. Vi kommer också att anpassa färger och färgschemat efter bakgrunden. 
+
+Sidan kommer följa Crap reglerna genom att på alla sidor förutom frontsidan att innehålla en tillbaka-knapp som tar kunden tillbaka till frontsidan. De kommer också finnas en utdragbar meny till vänster där man kan välja bland våra alternativ. Alla sidor förutom frontsidan kommer också att ha samma bakgrund för att visa samhörighet. Alla info-rutor kommer ha samma färg och liknande utseende. 
+
+**Ändring!!**
+Istället för att ha en utdragbar meny till vänster valde vi att ha en navigation bar som alltid sitter där istället. Anledningen är att sidan blir enklare att skapa, något som är nödvändigt då vi börjar få ont om tid, och att sidan blir enklare att förstå sig på. Detta är något som Henrik Hajkare säkert skulle uppskatta då han inte har stor vana av teknik och pga detta kanske inte skulle förstå en utdragbar meny. 
