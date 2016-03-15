@@ -37,8 +37,7 @@ Mobilsidan kommer att vara mycket lik originalet Det största skillnaden kommer 
 
 ## Sitemap
 
-https://github.com/itggot-Alexander-Samuelsson/Restaurang-Tranan/blob/master/Mockups%20%26%20Sitemap/sitemap%20tranan.png
-
+![](https://github.com/itggot-Alexander-Samuelsson/Restaurang-Tranan/blob/master/Mockups%20%26%20Sitemap/sitemap%20tranan.png)
 ## Generellt
 
 Färgtema för samtliga mockups: Vi kommer ha många bilder på tranor och sjöar som bakgrund, därför kommer rutor och knappar vara lite transparenta. Vi kommer också att anpassa färger och färgschemat efter bakgrunden. 
